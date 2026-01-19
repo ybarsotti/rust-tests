@@ -1,0 +1,25 @@
+{
+    "version": "2.0.0",
+    "inputs": [
+        {
+            "id": "nomeExercicio",
+            "type": "promptString",
+            "description": "Nome do exercício (ex: gigasecond)",
+            "default": ""
+        }
+    ],
+    "tasks": [
+        {
+            "label": "Download Rust Exercise",
+            "type": "shell",
+            // O VS Code vai substituir ${input:nomeExercicio} pelo que você digitar
+            "command": "exercism download --track=rust --exercise=${input:nomeExercicio}",
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "focus": true
+            }
+        }
+    ]
+}
